@@ -1,0 +1,119 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* ——— Color variables ——— */
+    --white_a700: #ffffff;
+    --black_900: #000000;
+    --gray_900: #262626;
+    --gray_300: #dddddc;
+    --red_a700: #d0021b;
+    --gray_600: #737373;
+    --gray_100: #f5f4f4;
+    --black_900_99: #00000099;
+    --gray_800: #4c4c4b;
+    --gray_300_01: #e6ded8;
+    --gray_900_01: #1a1a1a;
+    --blue_900: #21558d;
+    --lime_900: #925c37;
+    --gray_700: #585b45;
+    --gray_300_02: #f1e1e3;
+    --yellow_900: #d3632a;
+    --red_100: #fec9c9;
+    --red_800: #bd2830;
+    --gray_500: #b3a695;
+    --gray_800_01: #515435;
+    --gray_900_02: #262525;
+    --blue_gray_900: #222630;
+    --gray_800_03: #4a4e4f;
+    --gray_700_01: #5c604b;
+    --indigo_900: #103080;
+    --lime_900_01: #7c3c0e;
+    --black_900_3f: #0000003f;
+
+    /* ——— Shadow variables ——— */
+    --shadow-xs: 0 -6px 18px 0 #0000003f;
+
+    /* ——— Border radius variables ——— */
+    --radius-xs: 4px;
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+
+    /* ——— Spacing variables ——— */
+    --space-xs: 0.13rem;
+    --space-sm: 0.25rem;
+    --space-md: 0.38rem;
+    --space-lg: 0.5rem;
+    --space-xl: 0.63rem;
+    --space-2xl: 0.75rem;
+    --space-3xl: 0.81rem;
+    --space-4xl: 0.88rem;
+    --space-5xl: 1rem;
+    --space-6xl: 1.13rem;
+    --space-7xl: 1.25rem;
+    --space-8xl: 1.5rem;
+    --space-9xl: 1.88rem;
+    --space-10xl: 2rem;
+    --space-11xl: 2.13rem;
+    --space-12xl: 2.5rem;
+    --space-13xl: 2.75rem;
+    --space-14xl: 2.5rem;
+    --space-15xl: 3rem;
+  }
+
+  [type="text"],
+  input:where(:not([type])),
+  [type="email"],
+  [type="url"],
+  [type="password"],
+  [type="number"],
+  [type="date"],
+  [type="datetime-local"],
+  [type="month"],
+  [type="search"],
+  [type="tel"],
+  [type="time"],
+  [type="week"],
+  [multiple],
+  textarea,
+  select {
+    appearance: none;
+    background-color: transparent;
+    border-color: unset;
+    border-width: 0;
+    border-radius: unset;
+    padding: unset;
+    font-size: unset;
+    line-height: unset;
+  }
+
+  /* Override default focus colors for tailwindcss-forms */
+  [type="text"]:focus,
+  [type="email"]:focus,
+  [type="url"]:focus,
+  [type="password"]:focus,
+  [type="number"]:focus,
+  [type="date"]:focus,
+  [type="search"]:focus,
+  [multiple]:focus,
+  textarea:focus,
+  select:focus {
+    --tw-ring-color: transparent;
+    border-color: transparent;
+  }
+
+  [type="radio"]:focus,
+  [type="checkbox"]:focus {
+    --tw-ring-color: transparent;
+  }
+}
+
+@layer components {
+  /* ——— Container CSS ——— */
+  .container-xs {
+    @apply w-full mx-auto max-w-[78.50rem];
+  }
+}
