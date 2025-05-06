@@ -47,10 +47,10 @@ export default function LandingPage() {
 
         <LandingGreenBlock/>
         <LandingEverlaneBlock/>
-        {/*<LandingColumnvector />*/}
+        {/*<LandingColumnVector />*/}
         {/*<LandingListouroHoliday />*/}
         {/*<LandingColumnvector1 />*/}
-        {/*<LandingRowcomplimentar />*/}
+        {/*<LandingRowShipping />*/}
       </div>
       <Footer className="mt-[5.63rem]"/>
     </>

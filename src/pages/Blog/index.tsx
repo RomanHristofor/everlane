@@ -4,7 +4,7 @@ import Header from "../../components/Header";
 import BlogColumnourprogre from "./BlogColumnourprogre";
 import BlogColumnThelatest from "./BlogColumnTheLatest";
 import BlogRowFour from "./BlogRowFour";
-import BlogRowFollowuson from "./BlogRowFollowuson";
+import BlogRowFollowuson from "./BlogRowFollow";
 import BlogStackviewOne from "./BlogStackviewOne";
 import React from "react";
 

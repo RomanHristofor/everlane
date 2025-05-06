@@ -1,6 +1,6 @@
 import { Helmet } from "react-helmet";
 import { Img, Text, Heading, Button, Slider } from "../../components";
-import Easyreturnssection from "../../components/Easyreturnssection";
+import EasyReturnsSection from "../../components/EasyReturnsSection";
 import Header from "../../components/Header";
 import CartColumnOne from "./CartColumnOne";
 import CartRowcontinueTo from "./CartRowcontinueTo";
@@ -87,7 +87,7 @@ export default function CartPage() {
               </Text>
               <div className="flex items-start justify-between gap-[1.25rem] self-stretch sm:flex-col">
                 <Text
-                  size="txtxl"
+                  size="textxl"
                   as="p"
                   className="w-[68%] self-center text-[1.50rem] font-normal leading-[2.06rem] !text-[#000000] md:text-[1.38rem] sm:w-full"
                 >
@@ -250,7 +250,7 @@ export default function CartPage() {
             <div className="mt-[2.00rem] flex flex-col gap-[1.50rem] border-t border-solid border-[#dddddc] py-[1.50rem] sm:py-[1.25rem]">
               <Suspense fallback={<div>Loading feed...</div>}>
                 {data.map((d, index) => (
-                  <Easyreturnssection {...d} key={"listThree" + index} />
+                  <EasyReturnsSection {...d} key={"listThree" + index} />
                 ))}
               </Suspense>
             </div>

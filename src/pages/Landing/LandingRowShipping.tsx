@@ -1,7 +1,7 @@
 import { Text, Heading, Img } from "../../components";
 import React from "react";
 
-export default function LandingRowcomplimentar() {
+export default function LandingRowShipping() {
   return (
     <div className="mt-[5.63rem] flex items-center justify-center px-[3.50rem] md:flex-col md:px-[1.25rem]">
       <div className="flex w-[28%] flex-col gap-[1.25rem] md:w-full">

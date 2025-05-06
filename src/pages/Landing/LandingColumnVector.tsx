@@ -2,7 +2,7 @@ import { Button, Img, Text, Slider } from "../../components";
 import React, { useRef, useState } from "react";
 import AliceCarousel, { EventObject } from "react-alice-carousel";
 
-export default function LandingColumnvector() {
+export default function LandingColumnVector() {
   const [sliderState, setSliderState] = useState(0);
   const sliderRef = useRef<AliceCarousel>(null);
 

@@ -24,7 +24,7 @@ export default function EasyReturnsSection({
       />
       <div className="flex flex-1 flex-col items-start">
         <Heading
-          size="heading1xl"
+          size="headingxl"
           as="p"
           className="text-[0.88rem] font-semibold tracking-[0.00rem]"
         >

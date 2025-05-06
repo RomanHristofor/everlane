@@ -16,7 +16,7 @@ export default function ProductdetailColumn() {
       <div className="mt-[1.00rem] flex flex-col gap-[0.25rem] self-stretch">
         <div className="flex items-start justify-between gap-[1.25rem] sm:flex-col">
           <Heading
-            size="text5xl"
+            size="headingxl"
             as="h4"
             className="w-[68%] self-center text-[1.50rem] font-normal leading-[2.06rem] text-[#000000] md:text-[1.38rem] sm:w-full"
           >
@@ -161,7 +161,7 @@ export default function ProductdetailColumn() {
           />
           <div className="flex flex-col items-start">
             <Heading
-              size="heading1xl"
+              size="headingxl"
               as="h3"
               className="text-[0.88rem] font-semibold tracking-[0.08rem]"
             >
@@ -183,7 +183,7 @@ export default function ProductdetailColumn() {
       <div className="flex flex-col gap-[1.50rem]">
         <EasyReturnsSection
           headingText="Send It As A Gift"
-          detailText="Add a free personalized note during checkout."
+          detailsText="Add a free personalized note during checkout."
         />
       </div>
 
@@ -196,7 +196,7 @@ export default function ProductdetailColumn() {
           Part shirt, part jacket, all style.
         </Heading>
         <Text
-          size="text1xl"
+          size="textxl"
           as="p"
           className="w-full text-[0.88rem] font-normal leading-[1.00rem] tracking-[0.06rem] text-[#000000]"
         >
@@ -225,7 +225,7 @@ export default function ProductdetailColumn() {
           Model
         </Heading>
         <Text
-          size="text1xl"
+          size="textxl"
           as="p"
           className="mr-[2.50rem] self-end text-[0.88rem] font-normal tracking-[0.06rem] text-[#000000]"
         >
@@ -242,7 +242,7 @@ export default function ProductdetailColumn() {
           Fit
         </Heading>
         <Text
-          size="text1xl"
+          size="textxl"
           as="p"
           className="w-[72%] self-center text-[0.88rem] font-normal leading-[1.00rem] tracking-[0.06rem] text-[#000000]"
         >
@@ -256,7 +256,7 @@ export default function ProductdetailColumn() {
 
       <div className="flex flex-col items-start border-b border-solid border-[#dddddc] py-[1.25rem]">
         <Heading
-          size="text1xl"
+          size="headingxl"
           as="p"
           className="text-[1.00rem] font-semibold tracking-[0.08rem]"
         >

@@ -1,7 +1,7 @@
 import { Button, Heading } from "../../components";
 import React from "react";
 
-export default function BlogRowfollowuson() {
+export default function BlogRowFollow() {
   return (
     <div className="self-stretch">
       <div className="flex flex-col items-start justify-center gap-[2.00rem] bg-[#000000] py-[5.63rem] pl-[3.75rem] pr-[3.50rem] md:p-[1.25rem]">
