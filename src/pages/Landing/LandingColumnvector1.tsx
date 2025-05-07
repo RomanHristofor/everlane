@@ -37,11 +37,13 @@ export default function LandingColumnvector1() {
         <div className="flex-1 py-[1.25rem]">
           <Img
             src="images/img_vector1.svg"
+            loading="lazy"
             alt="Vector1"
             className="h-[1.50rem]"
           />
           <img
             src="images/img_vector_gray_900.svg"
+            loading="lazy"
             alt="Vector Eleven"
             className="h-[1.50rem]"
           />
