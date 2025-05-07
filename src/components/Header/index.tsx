@@ -26,15 +26,14 @@ export default function Header({ className = "" }: Props) {
 
   return (
     <>
+      <MobileDrawerMenu isOpen={isMenuOpen} toggleMenu={toggleMenu}/>
       <header className={`relative z-10 w-full bg-white`}>
         {/*<TopBar />*/}
         <div className="flex flex-col items-center gap-5 w-full">
           <div className="flex items-center justify-between w-full border border-[#ddd] px-20 md:px-5 py-3">
-            <MainMenu isOpen={isMenuOpen} />
-            {/*<MobileDrawerMenu isOpen={isMenuOpen} onClose={toggleMenu}/>*/}
+            {!isMenuOpen && <MainMenu isOpen={isMenuOpen} />}
             <Logo/>
             <RightMenu/>
-            <BurgerIcon isOpen={isMenuOpen} onClick={toggleMenu}/>
           </div>
           <BottomMenu />
         </div>

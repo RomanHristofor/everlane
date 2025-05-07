@@ -2,34 +2,34 @@ import {Button, Text} from "../../components";
 import React, {Suspense} from "react";
 
 const data = [
-  {newarrivals: "New Arrivals", shopTheLatest: "SHOP THE LATEST"},
-  {newarrivals: "Best-Sellers", shopTheLatest: "SHOP YOUR FAVORITES"},
-  {newarrivals: "The Holiday Outfit", shopTheLatest: "SHOP OCCASION"},
+  {title: "New Arrivals", text: "SHOP THE LATEST"},
+  {title: "Best-Sellers", text: "SHOP YOUR FAVORITES"},
+  {title: "The Holiday Outfit", text: "SHOP OCCASION"},
 ];
-
+// aspect-square
 export default function LandingListNewArrivals() {
   return (
-    <div className="flex gap-[0.75rem] md:flex-col max-w-[1800px] w-full">
+    <div className="w-full container mx-auto px-4 flex flex-col gap-6 sm:flex-row sm:flex-wrap sm:justify-center">
       <Suspense fallback={<div>Loading feed...</div>}>
         {data.map((d, index) => (
           <div
-            key={d.newarrivals}
-            className="flex w-[33.25rem] aspect-[3/4] flex-col items-center justify-center gap-[1.00rem] bg-cover bg-no-repeat px-[3.50rem] py-[12.63rem] md:h-auto md:p-[1.25rem]"
-            style={{backgroundImage: `url(/images/img__${index}.png)`}}
+            key={d.title}
+            className="w-full sm:w-[26rem] aspect-[3/4] flex flex-col items-center justify-center gap-4 bg-cover bg-no-repeat px-4 py-16 sm:px-8 sm:py-20"
+            style={{ backgroundImage: `url(/images/img__${index}.png)` }}
           >
             <Text
               size="text8xl"
               as="p"
-              className="text-[2.50rem] font-normal tracking-[0.00rem] !text-[#ffffff] md:text-[2.38rem] sm:text-[2.25rem]"
+              className="text-white text-[2.25rem] sm:text-[2.38rem] md:text-[2.5rem] font-normal tracking-tight"
             >
-              {d.newarrivals}{index}
+              {d.title}{index}
             </Text>
             <Button
               size="xl"
               shape="square"
-              className="mt-[2.25rem] px-12 py-5 border border-white text-white font-medium tracking-[0.06rem] hover:bg-white hover:text-black transition"
+              className="mt-6 px-6 py-3 sm:px-10 sm:py-5 border border-white text-white font-medium tracking-wide hover:bg-white hover:text-black transition"
             >
-              {d.shopTheLatest}
+              {d.text}
             </Button>
           </div>
         ))}

@@ -17,11 +17,10 @@ export default function CartColumnOne() {
         <div className="flex flex-col gap-[0.75rem] self-stretch">
           <Common2
             className="sm:flex-col"
-            order="Small | Black"
-            thermoganic={false}
+            offer="Small | Black"
+            theorganic={false}
             mediumBlack="(30 off)"
-            imageThree={false}
-            className="mb-[8.88rem] md:mb-0 sm:flex-col"
+            imageThree={''}
           />
         </div>
 

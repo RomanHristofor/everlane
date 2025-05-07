@@ -1,4 +1,5 @@
 import React from "react";
+import BurgerIcon from "./BurgerIcon";
 
 const menuItems = [
   { label: "Women", href: "#" },
@@ -12,18 +13,19 @@ const menuItems = [
 
 interface Props {
   isOpen: boolean;
-  onClose: () => void;
+  toggleMenu: () => void;
 }
 
-export default function MobileDrawerMenu({ isOpen, onClose }: Props) {
+export default function MobileDrawerMenu({ isOpen, toggleMenu }: Props) {
   return (
     <>
+      {!isOpen && <BurgerIcon isOpen={isOpen} onClick={toggleMenu} />}
       {/* Overlay */}
       <div
         className={`fixed inset-0 bg-black bg-opacity-40 transition-opacity duration-300 z-40 ${
           isOpen ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
         }`}
-        onClick={onClose}
+        onClick={toggleMenu}
       />
 
       {/* Side Drawer */}
@@ -33,7 +35,7 @@ export default function MobileDrawerMenu({ isOpen, onClose }: Props) {
         } md:hidden`}
       >
         <div className="flex justify-between items-center p-4 border-b border-gray-200">
-          <button onClick={onClose} className="flex items-center gap-2">
+          <button onClick={toggleMenu} className="flex items-center gap-2">
             <svg className="w-6 h-6" stroke="currentColor" fill="none" viewBox="0 0 24 24">
               <path
                 strokeLinecap="round"

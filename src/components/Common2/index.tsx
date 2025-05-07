@@ -10,7 +10,7 @@ interface Props {
   one?: React.ReactNode;
   imageTwo?: string;
   theorganic?: React.ReactNode;
-  mediumblack?: React.ReactNode;
+  mediumBlack?: React.ReactNode;
   imageThree?: string;
 }
 
@@ -22,7 +22,7 @@ export default function Common2({
   one,
   imageTwo,
   theorganic,
-  mediumblack = "Medium | Black",
+  mediumBlack = "Medium | Black",
   imageThree,
   ...props
 }: Props) {
@@ -120,7 +120,7 @@ export default function Common2({
               as="p"
               className="text-[0.75rem] font-normal tracking-[0.00rem] !text-[#737373]"
             >
-              {mediumblack}
+              {mediumBlack}
             </Text>
             {!!imageThree ? (
               <Img

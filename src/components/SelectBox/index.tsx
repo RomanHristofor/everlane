@@ -27,6 +27,8 @@ type SelectProps = Partial<{
   isMulti: boolean;
   onChange: (option: any) => void;
   value: string;
+  name?: string;
+  placeholder?: string;
   indicator?: React.ReactElement;
   selectOptionLabel: (e: any) => string;
   children: React.ReactNode;

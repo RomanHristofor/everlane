@@ -2,12 +2,14 @@ import React from "react";
 
 interface Props {
   isOpen: boolean;
-  onClick: () => void;
+  onClick?: () => void;
 }
 
 export default function BurgerIcon({isOpen, onClick}: Props) {
   return (
-    <div className={`hidden md:block ${isOpen && 'absolute right-2 top-2 z-50'}`}>
+    <div
+      className={`block md:hidden ${isOpen && 'absolute right-2 top-2 z-50'}`}
+    >
       <button
         onClick={onClick}
         className="flex items-center justify-center p-2"

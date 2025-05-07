@@ -47,7 +47,6 @@ export default function ProductdetailColumnfilter() {
           reviewTitle="Super comfy"
           reviewDescription="Great quality, warm and super comfy. Got the XL cuz I have a large back and it fits perfect. It does run a bit oversized which is good."
           reviewDuration="14 days ago"
-          className="mb-[3.5rem] md:mb-0 md:flex-col"
         />
       </div>
     </div>

@@ -20,7 +20,7 @@ const subMenu = [
 
 export default function BottomMenu({...props}: Props) {
   return (
-    <nav className="block md:hidden">
+    <nav className="hidden md:block">
       <ul className="flex flex-nowrap justify-center gap-6 text-xs tracking-wider text-[#262626] px-4 md:px-10">
         {subMenu.map((item) => (
           <li key={item.label} className="whitespace-nowrap px-4 py-3">

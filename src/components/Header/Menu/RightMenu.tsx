@@ -9,7 +9,7 @@ const rightMenu = [
 
 export default function RightMenu() {
   return (
-    <div className="md:hidden flex items-center gap-5">
+    <div className="hidden md:flex items-center gap-5">
       {rightMenu.map(({label, href, icon}, idx) => (
         <a href={href} key={label}>
           <Img

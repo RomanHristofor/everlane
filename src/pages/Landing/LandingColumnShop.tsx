@@ -2,43 +2,38 @@ import { Text, Img } from "../../components";
 import React, { Suspense } from "react";
 
 const data = [
-  { shirtsOne: "images/img_image.png", shirtsTwo: "SHIRTS" },
-  { shirtsOne: "images/img_image_262x212.png", shirtsTwo: "DENIM" },
-  { shirtsOne: "images/img_image_1.png", shirtsTwo: "TEES" },
-  { shirtsOne: "images/img_image_2.png", shirtsTwo: "PANTS" },
-  { shirtsOne: "images/img_image_3.png", shirtsTwo: "SWEATERS" },
-  { shirtsOne: "images/img_image_4.png", shirtsTwo: "OUTERWEAR" },
+  { icon: "images/img_image.png", title: "SHIRTS" },
+  { icon: "images/img_image_262x212.png", title: "DENIM" },
+  { icon: "images/img_image_1.png", title: "TEES" },
+  { icon: "images/img_image_2.png", title: "PANTS" },
+  { icon: "images/img_image_3.png", title: "SWEATERS" },
+  { icon: "images/img_image_4.png", title: "OUTERWEAR" },
 ];
 
 export default function LandingColumnShop() {
   return (
-    <div className="flex flex-col items-center gap-[1.50rem]">
-      <Text
-        size="text5xl"
-        as="p"
-        className="text-[1.50rem] font-normal md:text-[1.38rem]"
-      >
+    <div className="flex flex-col items-center gap-6">
+      <Text size="text5xl" as="p" className="text-[1.38rem] font-normal sm:text-[1.5rem]">
         Shop by Category
       </Text>
-
-      <div className="flex gap-[0.50rem] self-stretch md:flex-col">
-        <Suspense fallback={<div>Loading feed...</div>}>
+      <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:justify-center">
+        <Suspense fallback={<div>Loading...</div>}>
           {data.map((d) => (
             <div
-              key={d.shirtsOne}
-              className="flex w-[18rem] flex-col items-center gap-[0.75rem] md:px-[1.25rem]"
+              key={d.icon}
+              className="flex w-full sm:w-[16rem] flex-col items-center gap-1"
             >
               <Img
-                src={d.shirtsOne}
-                alt="Shirts"
-                className="h-[24rem] w-full object-cover md:h-auto"
+                src={d.icon}
+                alt="Category"
+                className="h-[20rem] sm:h-[20rem] w-full object-cover"
               />
               <Text
                 size="textxl"
                 as="p"
                 className="text-[0.88rem] font-normal tracking-[0.06rem] underline"
               >
-                {d.shirtsTwo}
+                {d.title}
               </Text>
             </div>
           ))}
