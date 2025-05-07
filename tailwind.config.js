@@ -1,13 +1,16 @@
 module.exports = {
   mode: "jit",
-  content: ["./src/**/*.{js,ts,jsx,tsx,html,mdx}", "./src/**/**/*.{js,ts,jsx,tsx,html,mdx}"],
+  content: [
+    "./src/**/*.{js,ts,jsx,tsx,html,mdx}",
+    "./src/**/**/*.{js,ts,jsx,tsx,html,mdx}"
+  ],
   darkMode: "class",
   theme: {
-    // screens: {
-    //   md: {max: "1050px"},
-    //   sm: {max: "550px"}
-    // },
-    extend: {}
+    extend: {
+      fontFamily: {
+        inter: ['Inter', 'sans-serif'],
+      },
+    },
   },
   plugins: [require("@tailwindcss/forms")],
 };
