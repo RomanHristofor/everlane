@@ -1,6 +1,6 @@
 import fs from 'fs/promises';
 import path from 'path';
-import globby from 'globby';
+import { globby } from 'globby';
 import imagemin from 'imagemin';
 import mozjpeg from 'imagemin-mozjpeg';
 import pngquant from 'imagemin-pngquant';
