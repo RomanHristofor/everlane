@@ -23,19 +23,7 @@ export default function LandingPage() {
           </div>
         </section>
 
-
-        {/*<section*/}
-        {/*  className="w-full px-6 mt-[5.63rem] flex flex-col gap-[5.63rem] md:gap-[4.19rem] sm:gap-[2.81rem] sm:px-2">*/}
-        {/*  <div className="flex flex-wrap justify-center gap-4 sm:flex-col sm:items-center">*/}
-        {/*    <LandingColumnShop/>*/}
-        {/*  </div>*/}
-
-        {/*  <div className="flex flex-wrap justify-center gap-4 sm:flex-col sm:items-center">*/}
-        {/*    <LandingListNewArrivals/>*/}
-        {/*  </div>*/}
-        {/*</section>*/}
-
-        {/*<LandingGreenBlock />*/}
+        <LandingGreenBlock />
         <LandingEverlaneBlock/>
         {/*<LandingColumnVector />*/}
         {/*<LandingListouroHoliday />*/}

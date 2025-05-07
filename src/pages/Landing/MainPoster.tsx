@@ -12,6 +12,7 @@ export default function MainPoster() {
         className="absolute inset-0 w-full h-full object-cover"
         loading="eager"
         decoding="async"
+        // @ts-ignore
         fetchpriority="high"
       />
 
