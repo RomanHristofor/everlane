@@ -1,4 +1,4 @@
-import { Button, Img, Text, Slider } from "../../components";
+import { Img, Text, Slider } from "../../components";
 import React, { useRef, useState } from "react";
 import AliceCarousel, { EventObject } from "react-alice-carousel";
 
@@ -61,7 +61,7 @@ export default function LandingEverlaneBlock() {
             }}
             ref={sliderRef}
             items={data.map((item, idx) => (
-              <React.Fragment key={Math.random() + idx}>
+              <React.Fragment key={item.text}>
                 <div className="px-[0.3rem]">
                   <div className="flex flex-1 flex-col gap-[0.38rem] md:self-stretch">
                     <Img

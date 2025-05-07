@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react';
 import tsconfigPaths from 'vite-tsconfig-paths';
 import obfuscatorPlugin from 'vite-plugin-javascript-obfuscator';
 
-export default defineConfig({
+export default defineConfig(({ mode }) => ({
   build: {
     sourcemap: false,
     outDir: 'dist',
@@ -11,20 +11,24 @@ export default defineConfig({
   plugins: [
     react(),
     tsconfigPaths(),
-    obfuscatorPlugin({
-      options: {
-        compact: true,
-        controlFlowFlattening: true,
-        controlFlowFlatteningThreshold: 0.75,
-        deadCodeInjection: true,
-        deadCodeInjectionThreshold: 0.4,
-        stringArray: true,
-        stringArrayEncoding: ['base64'],
-        stringArrayThreshold: 0.75,
-        transformObjectKeys: true,
-        unicodeEscapeSequence: false,
-      },
-    }),
+    ...(mode === 'production'
+      ? [
+        obfuscatorPlugin({
+          options: {
+            compact: true,
+            controlFlowFlattening: true,
+            controlFlowFlatteningThreshold: 0.75,
+            deadCodeInjection: true,
+            deadCodeInjectionThreshold: 0.4,
+            stringArray: true,
+            stringArrayEncoding: ['base64'],
+            stringArrayThreshold: 0.75,
+            transformObjectKeys: true,
+            unicodeEscapeSequence: false,
+          },
+        }),
+      ]
+      : []),
   ],
   base: '/',
-});
+}));
